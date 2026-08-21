@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Davionics Solutions - Soporte técnico, mantenimiento y soluciones de tecnología para consultorios y pequeñas empresas de CDMX.">
+  <title>Davionics Solutions | Soporte Técnico CDMX</title>
+  <style>
+    :root{--bg:#05070b;--panel:#0b1018;--text:#f4f7fb;--muted:#aeb8c8;--blue:#19a9ff;--purple:#a74cff;--line:#1b2635;}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+    a{color:inherit;text-decoration:none}
+    .container{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(5,7,11,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+    nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    nav img{height:48px;width:auto;object-fit:contain}
+    nav .links{display:flex;gap:24px;color:#dce5f2;font-size:14px}
+    nav .links a:hover{color:var(--blue)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:9px;background:linear-gradient(100deg,#087fe0,#8d35e8);font-weight:700;box-shadow:0 8px 25px rgba(25,169,255,.18)}
+    .hero{padding:92px 0 80px;background:radial-gradient(circle at 75% 25%,rgba(25,169,255,.15),transparent 30%),radial-gradient(circle at 25% 70%,rgba(167,76,255,.12),transparent 30%)}
+    .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:55px;align-items:center}
+    .eyebrow{color:var(--blue);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:13px;margin-bottom:16px}
+    h1{font-size:clamp(40px,6vw,68px);line-height:1.02;margin-bottom:22px}
+    h1 span{background:linear-gradient(90deg,#19a9ff,#b052ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .hero p{color:var(--muted);font-size:19px;max-width:680px;margin-bottom:30px}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+    .secondary{border:1px solid #263548;padding:12px 19px;border-radius:9px;color:#dbe6f5}
+    .hero-card{background:linear-gradient(145deg,rgba(14,23,35,.95),rgba(8,11,18,.95));border:1px solid #223147;border-radius:18px;padding:30px;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+    .hero-card h3{margin-bottom:18px;font-size:22px}.hero-card li{list-style:none;padding:9px 0;color:#d8e1ee;border-bottom:1px solid #1b2635}.hero-card li:last-child{border-bottom:0}
+    section{padding:78px 0}.section-head{text-align:center;max-width:760px;margin:0 auto 42px}.section-head h2{font-size:36px;margin-bottom:10px}.section-head p{color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:26px}.card h3{margin:10px 0 8px}.card p{color:var(--muted);font-size:15px}.icon{font-size:27px;color:var(--blue)}
+    .plans .card{position:relative}.plans .featured{border-color:#8c43dc;box-shadow:0 0 0 1px rgba(167,76,255,.15)}.price{font-size:30px;font-weight:800;margin:12px 0;color:#fff}.card ul{margin:15px 0 0 18px;color:#c6d0df}.card li{margin:7px 0}
+    .about{background:#080d14}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.about p{color:var(--muted);margin:12px 0}.about strong{color:#fff}
+    .cta{background:linear-gradient(100deg,rgba(15,128,224,.18),rgba(142,55,232,.18));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .cta-box{display:flex;align-items:center;justify-content:space-between;gap:25px}.cta h2{font-size:34px}.cta p{color:var(--muted);margin-top:7px}
+    .contact-grid{display:grid;grid-template-columns:1fr 300px;gap:30px}.contact-box{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:28px}.contact-item{margin:18px 0}.contact-item small{display:block;color:#8290a4;text-transform:uppercase;letter-spacing:1px}.contact-item a{font-size:20px;color:#fff}.qr{width:240px;max-width:100%;display:block;margin:auto;background:#fff;padding:10px;border-radius:10px}.qr-note{text-align:center;color:var(--muted);font-size:13px;margin-top:12px}
+    footer{border-top:1px solid var(--line);padding:25px 0;color:#78869a;font-size:13px}.footer-inner{display:flex;justify-content:space-between;gap:20px}
+    @media(max-width:800px){nav .links{display:none}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.hero{padding-top:65px}.cta-box{flex-direction:column;align-items:flex-start}.footer-inner{flex-direction:column}.hero-card{order:-1}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="container">
+    <nav>
+      <a href="#inicio"><img src="logo.png" alt="Davionics Solutions"></a>
+      <div class="links"><a href="#servicios">Servicios</a><a href="#planes">Planes</a><a href="#nosotros">Nosotros</a><a href="#contacto">Contacto</a></div>
+      <a class="btn" href="https://wa.me/525638488554?text=Hola%20Davionics%20Solutions,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20sobre%20sus%20servicios." target="_blank" rel="noopener">WhatsApp</a>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio">
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">Soporte técnico profesional · CDMX</div>
+        <h1>La tecnología debe <span>trabajar para ti.</span></h1>
+        <p>Soporte técnico, mantenimiento y soluciones de tecnología para consultorios médicos, profesionales independientes y pequeñas empresas.</p>
+        <div class="hero-actions"><a class="btn" href="https://wa.me/525638488554?text=Hola%20Davionics%20Solutions,%20quiero%20una%20cotizaci%C3%B3n." target="_blank" rel="noopener">Solicitar cotización</a><a class="secondary" href="#servicios">Ver servicios</a></div>
+      </div>
+      <div class="hero-card"><h3>Nos encargamos de tu tecnología.</h3><ul><li>✓ Mantenimiento preventivo</li><li>✓ Soporte técnico presencial y remoto</li><li>✓ Redes y conectividad</li><li>✓ Respaldos y seguridad</li><li>✓ Instalación y configuración de software</li><li>✓ Atención personalizada</li></ul></div>
+    </div>
+  </section>
+
+  <section id="servicios">
+    <div class="container"><div class="section-head"><h2>Servicios</h2><p>Soluciones prácticas para que puedas concentrarte en tu trabajo mientras nosotros cuidamos la parte tecnológica.</p></div>
+      <div class="grid">
+        <article class="card"><div class="icon">⚙</div><h3>Mantenimiento</h3><p>Preventivo y correctivo para computadoras y periféricos. Limpieza, optimización y revisión general.</p></article>
+        <article class="card"><div class="icon">▣</div><h3>Soporte técnico</h3><p>Atención presencial y remota para resolver fallas, configuraciones y problemas cotidianos.</p></article>
+        <article class="card"><div class="icon">⌁</div><h3>Redes y conectividad</h3><p>Configuración y diagnóstico de redes, WiFi, impresoras y conectividad entre equipos.</p></article>
+        <article class="card"><div class="icon">◈</div><h3>Respaldos y seguridad</h3><p>Buenas prácticas para proteger información, mantener respaldos y reducir riesgos de pérdida de datos.</p></article>
+        <article class="card"><div class="icon">⬡</div><h3>Software</h3><p>Instalación, configuración y actualización de sistemas operativos y aplicaciones.</p></article>
+        <article class="card"><div class="icon">◉</div><h3>Atención personalizada</h3><p>Servicio pensado para negocios que necesitan un técnico de confianza sin contratar un departamento de TI.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="planes" class="plans about">
+    <div class="container"><div class="section-head"><h2>Planes de mantenimiento</h2><p>Una visita o dos al mes pueden evitar que un pequeño problema termine convirtiéndose en una interrupción de trabajo.</p></div>
+      <div class="grid">
+        <article class="card"><h3>Esencial</h3><div class="price">A cotizar</div><ul><li>Visita mensual</li><li>Soporte remoto</li><li>Mantenimiento preventivo</li><li>Revisión general de equipos</li></ul></article>
+        <article class="card featured"><h3>Profesional</h3><div class="price">A cotizar</div><ul><li>2 visitas mensuales</li><li>Soporte remoto</li><li>Respaldo de información</li><li>Optimización de equipos</li><li>Inventario básico</li></ul></article>
+        <article class="card"><h3>Personalizado</h3><div class="price">A cotizar</div><ul><li>Servicios según necesidades</li><li>Atención prioritaria</li><li>Redes y conectividad</li><li>Proyectos específicos</li></ul></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="nosotros">
+    <div class="container about-grid"><div><div class="eyebrow">Davionics Solutions</div><h2>Soporte cercano, profesional y sin complicaciones.</h2></div><div><p>Trabajamos para que la tecnología deje de ser una preocupación y se convierta en una herramienta confiable para tu negocio.</p><p><strong>Especialmente pensado para consultorios y pequeñas empresas de CDMX</strong> que necesitan atención personalizada y soluciones proporcionales a sus necesidades.</p></div></div>
+  </section>
+
+  <section class="cta"><div class="container cta-box"><div><h2>¿Tu equipo está fallando?</h2><p>Cuéntanos qué necesitas y revisamos la mejor solución.</p></div><a class="btn" href="https://wa.me/525638488554?text=Hola%20Davionics%20Solutions,%20necesito%20soporte%20t%C3%A9cnico." target="_blank" rel="noopener">Hablar por WhatsApp</a></div></section>
+
+  <section id="contacto">
+    <div class="container"><div class="section-head"><h2>Contacto</h2><p>Solicita información, agenda una visita o pide una cotización.</p></div>
+      <div class="contact-grid">
+        <div class="contact-box"><div class="contact-item"><small>WhatsApp</small><a href="https://wa.me/525638488554" target="_blank" rel="noopener">56 3848 8554</a></div><div class="contact-item"><small>Zona de atención</small><span>CDMX y zonas cercanas</span></div><div class="contact-item"><small>Atención</small><span>Presencial y remota · Con cita previa</span></div></div>
+        <div class="contact-box"><img class="qr" src="whatsapp-qr.jpg" alt="Código QR de WhatsApp Davionics Solutions"><div class="qr-note">Escanea para escribirnos por WhatsApp</div></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="container footer-inner"><span>© 2026 Davionics Solutions. Todos los derechos reservados.</span><span>Reparación &amp; Software · CDMX</span></div></footer>
+</body>
+</html>
