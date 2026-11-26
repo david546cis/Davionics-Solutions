@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://david546cis.github.io/Davionics-Solutions/sitemap.xml
