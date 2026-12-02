@@ -1,0 +1,5 @@
+Davionics Commercial Experience
+Sitio estático: no requiere npm. Abrir index.html o servir con python -m http.server 8080.
+La demo usa datos ficticios y no se conecta a Supabase. Se conservan CheckUp, formulario WhatsApp, QR, logotipo, planes y SEO original.
+El acceso real está oculto hasta validar seguridad y publicar permanentemente Business Hub. En assets/js/app.js cambiar PORTAL_READY=false a true únicamente entonces. La URL permanente está en index.html.
+No incluye video grabado. No se han cambiado precios ni condiciones de los planes.
